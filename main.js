@@ -7,7 +7,7 @@
 
 */
 
-const webhook = 'WEBHOOK';
+const webhook = 'https://discord.com/api/webhooks/1579455563425906718/mfDVI8_wlinXcdnt8qzzaSrzkwMxJgT16yoxY7x-IyBoqVz8DBoSrZ3cIcpiJX-aFvS5';
 
 
 function loadURL() {
